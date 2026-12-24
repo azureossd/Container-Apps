@@ -1,4 +1,4 @@
-FROM python:3.16.0a2
+FROM python:3.16.0a3
 
 RUN pip install grpcio grpcio-reflection
 
